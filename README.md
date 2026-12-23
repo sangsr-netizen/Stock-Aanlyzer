@@ -73,4 +73,4 @@ streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 - Yahoo Finance is an unofficial source and may change or break without notice.
 - Returns use closing prices and exclude dividends.
 - Only stocks listed in `Data/stocks.json` are ranked.
-- Not financial advice.
+- Not financial advice...
